@@ -1,5 +1,5 @@
 <h2><u>👋 Hi, I'm Joe</u></h2>
-🚀 Software Engineer | Blockchain Enthusiast | Web3.0</br>
+🚀 Software Engineer | AI/LLM Applications | Backend Developer</br>
 🎯 Passionate about building scalable systems, optimizing performance, and writing clean, maintainable code.
 
 ### 🛠️ Tech Stack & Skills
